@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier; DO NOT edit manually.
+_commit: v1.3.4
+_src_path: gh:stromy-org/claude-marketplace-template
+author_name: William Masquelier
+client_name: Outbound Tribe
+client_slug: outboundtribe
+github_org: stromy-org
+marketplace_name: Outbound Tribe Plugin Marketplace
+marketplace_slug: outboundtribe-marketplace
+plugin_description: 'Claude Code plugin for Outbound Tribe: branded documents through
+    stromy-format, website edits through the asset broker, and verified contact lookups'
+plugin_slug: outboundtribe-plugin
