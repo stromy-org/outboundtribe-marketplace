@@ -8,10 +8,10 @@
   "plugins": [
     {
       "name": "outboundtribe",
-      "description": "Claude Code plugin for Outbound Tribe: branded documents through stromy-format, website edits through the asset broker, and verified contact lookups",
-      "version": "0.1.0",
+      "description": "Claude Code plugin for Outbound Tribe branded deliverables",
+      "version": "0.1.1",
       "author": {
-        "name": "William Masquelier"
+        "name": "stromy-org"
       },
       "source": {
         "source": "url",
