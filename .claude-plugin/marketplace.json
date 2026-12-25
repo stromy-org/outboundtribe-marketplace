@@ -9,7 +9,7 @@
     {
       "name": "outboundtribe",
       "description": "Claude Code plugin for Outbound Tribe branded deliverables",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "author": {
         "name": "stromy-org"
       },
